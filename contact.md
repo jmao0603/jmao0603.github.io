@@ -3,5 +3,5 @@ layout: page
 title: 聯絡
 permalink: /contact/
 ---
-- Email：hello@example.com
-- Instagram：@your_name
+- Email：gamao0603@gmail.com
+- Instagram：@jmao0603
