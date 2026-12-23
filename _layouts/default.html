@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ page.title }} | {{ site.title }}</title><link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}"></head><body>
+<div class="wrap"><a class="logo" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+<form action="{{ '/search/' | relative_url }}"><input type="search" name="q" placeholder="搜尋作品與文章" aria-label="搜尋"></form>
+<nav>{% for g in site.data.nav %}{% assign o = false %}{% for i in g.items %}{% if i.url == page.url %}{% assign o = true %}{% endif %}{% endfor %}
+<details style="--c:{{ g.color }}"{% if o %} open{% endif %}><summary>{{ g.name }}</summary>{% for i in g.items %}<a href="{{ i.url | relative_url }}"{% if i.url == page.url %} aria-current="page"{% endif %}>{{ i.name }}</a>{% endfor %}</details>{% endfor %}</nav>
+<main>{{ content }}</main></div></body></html>

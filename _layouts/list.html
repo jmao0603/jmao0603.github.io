@@ -1,0 +1,7 @@
+---
+layout: default
+---
+<h1>{{ page.title }}</h1>
+{% assign all = site[page.kind] %}{% assign items = all | where: "category", page.sub | sort: "date" | reverse %}
+{% for w in items %}<article><h2><a href="{{ w.url | relative_url }}">{{ w.title }}</a></h2><p class="date">{{ w.date | date: "%Y-%m-%d" }}</p>
+{% if w.cover %}<a href="{{ w.url | relative_url }}"><img src="{{ w.cover | relative_url }}" alt="{{ w.title }}" loading="lazy"></a>{% endif %}</article>{% else %}<p>這裡還沒有內容。</p>{% endfor %}

@@ -1,0 +1,13 @@
+---
+layout: default
+title: 搜尋
+permalink: /search/
+---
+<h1>搜尋結果</h1>
+<ul id="r">{% assign all = site.design | concat: site.photo | concat: site.draw | concat: site.posts %}{% for w in all %}<li><a href="{{ w.url | relative_url }}">{{ w.title }}</a></li>{% endfor %}</ul>
+<p id="none" hidden>找不到內容，換個關鍵字試試。</p>
+<script>
+const q=(new URLSearchParams(location.search).get("q")||"").toLowerCase();let n=0;
+document.querySelectorAll("#r li").forEach(li=>{li.hidden=!li.textContent.toLowerCase().includes(q);if(!li.hidden)n++});
+document.getElementById("none").hidden=n>0;
+</script>

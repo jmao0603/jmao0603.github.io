@@ -1,0 +1,11 @@
+title: jmao0603
+url: https://jmao0603.github.io
+timezone: Asia/Taipei
+permalink: /posts/:year-:month-:day-:title/
+collections:
+  design: {output: true}
+  photo: {output: true}
+  draw: {output: true}
+defaults:
+  - scope: {path: ""}
+    values: {layout: work}

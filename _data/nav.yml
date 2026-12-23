@@ -1,0 +1,5 @@
+- {name: 關於, color: "#4ec9b0", items: [{name: 簡介, url: /}, {name: 聯絡, url: /contact/}]}
+- {name: 設計, color: "#c586c0", items: [{name: 品牌識別, url: /design/brand/}, {name: 介面設計, url: /design/ui/}]}
+- {name: 攝影, color: "#dcdcaa", items: [{name: 街頭, url: /photo/street/}, {name: 旅行, url: /photo/travel/}]}
+- {name: 插畫, color: "#ce9178", items: [{name: 日常速寫, url: /draw/daily/}, {name: 系列創作, url: /draw/series/}]}
+- {name: 文章, color: "#9cdcfe", items: [{name: 創作筆記, url: /posts/notes/}, {name: 隨筆, url: /posts/essay/}]}
