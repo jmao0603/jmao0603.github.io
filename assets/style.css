@@ -4,7 +4,7 @@ body{background:#1e1e1e;color:#d4d4d4;font:15px/1.8 ui-monospace,Menlo,Consolas,
 a{color:#569cd6;text-decoration:none}a:hover{text-decoration:underline}
 .logo{font-size:20px;font-weight:700}form{justify-self:end;width:min(100%,300px)}
 input{width:100%;background:#3c3c3c;border:0;border-radius:4px;color:#d4d4d4;font:inherit;padding:8px 14px}
-nav{background:#252526;padding:12px;align-self:start}summary{color:var(--c);cursor:pointer}
+nav{padding:0;align-self:start}summary{color:var(--c);cursor:pointer}
 details a{display:block;padding-left:20px;color:var(--c)}a[aria-current]{color:#fff;font-weight:700}
 h1{color:#569cd6;font-size:24px}h2{color:#4ec9b0;font-size:17px;margin:32px 0 8px}
 p,ul,ol,blockquote{margin:12px 0}ul,ol{padding-left:24px}
